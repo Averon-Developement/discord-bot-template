@@ -1,4 +1,4 @@
-# Discord Bot Template
+# Reusable Discord Bot Template
 A reusable Discord.py bot template for our Discord bots.
 
 ## Getting Started
