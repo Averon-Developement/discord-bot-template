@@ -15,9 +15,15 @@ pip install -r requirements.txt
 ```
 
 ### 3. Configure the Bot
-Rename **.env.example** to **.env** and add your bot token inside the **.env** file
+Rename **.env.example** to **.env** and add your bot token and database credentials inside the **.env** file
 ```bash
 TOKEN=YOUR_BOT_TOKEN_HERE
+
+DBHOST=YOUR_DATABASE_HOST
+DBPORT=YOUR_DATABASE_PORT
+DBNAME=YOUR_DATABASE_NAME
+DBUSER=YOUR_DATABASE_USER
+DBPASS=YOUR_DATABASE_PASSWORD
 ```
 
 ### 4. Run the Bot
